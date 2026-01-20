@@ -1,0 +1,44 @@
+{
+  "name": "wow-media",
+  "version": "1.0.0",
+  "description": "Handle upload file Wow",
+  "main": "index.js",
+  "scripts": {
+    "dev": "nodemon index.js",
+    "start": "node index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sonnt612/wow-media-service.git"
+  },
+  "author": "wow team",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/sonnt612/wow-media-service/issues"
+  },
+  "homepage": "https://github.com/sonnt612/wow-media-service#README",
+  "dependencies": {
+    "async": "^2.6.0",
+    "aws-sdk": "^2.382.0",
+    "config": "^1.30.0",
+    "cors": "2.8.5",
+    "express": "^4.16.3",
+    "fluent-ffmpeg": "^2.1.2",
+    "gm": "^1.23.1",
+    "heic-convert": "^1.2.4",
+    "image-size": "^1.0.0",
+    "lodash": "^4.17.10",
+    "moment": "^2.24.0",
+    "mongoose": "^5.0.17",
+    "ms": "^2.1.1",
+    "multer": "^1.4.1",
+    "redis": "^2.8.0",
+    "request": "^2.88.2",
+    "request-promise": "^4.2.6",
+    "sharp": "^0.29.0",
+    "util": "^0.12.4",
+    "validator": "^10.0.0",
+    "winston": "^2.4.2",
+    "winston-daily-rotate-file": "^3.1.3"
+  }
+}

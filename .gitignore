@@ -1,0 +1,10 @@
+node_modules/
+logs/
+config/
+.idea/
+public/
+npm-debug.log
+yarn.log
+.vscode/
+test/
+.kiro/
